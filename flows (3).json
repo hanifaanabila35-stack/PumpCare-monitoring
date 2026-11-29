@@ -1,0 +1,2162 @@
+[
+    {
+        "id": "c4bf0aedfb7bc869",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "mqttbroker",
+        "type": "mqtt-broker",
+        "name": "Configure MQTT broker",
+        "broker": "YOUR_MQTT_BROKER",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "b69ecc32c2dc814f",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "273b28ac5eb7cb83",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#101d32",
+            "primary": "#002563",
+            "bgPage": "#081426",
+            "groupBg": "#17263e",
+            "groupOutline": "#334155"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "5e9471cccae470e4",
+        "type": "ui-page",
+        "name": "Dashboard",
+        "ui": "b69ecc32c2dc814f",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "273b28ac5eb7cb83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "ad922091195ccb70",
+        "type": "ui-group",
+        "name": "WP-001 | Pump Monitoring",
+        "page": "5e9471cccae470e4",
+        "width": "12",
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": false,
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "174f22248e730150",
+        "type": "ui-page",
+        "name": "Equipment Detail",
+        "ui": "b69ecc32c2dc814f",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "273b28ac5eb7cb83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 3,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "2ff98906395c1681",
+        "type": "ui-group",
+        "name": "WP-001 Equipment Information",
+        "page": "174f22248e730150",
+        "width": "12",
+        "height": "1",
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "ecf535a92883e88a",
+        "type": "ui-page",
+        "name": "Alarm & Event",
+        "ui": "b69ecc32c2dc814f",
+        "path": "/alarm-event",
+        "icon": "alert",
+        "layout": "grid",
+        "theme": "273b28ac5eb7cb83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "d59e94daf4a6a5d1",
+        "type": "ui-group",
+        "name": "Alarm & Event Log",
+        "page": "ecf535a92883e88a",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "6abab75c363fb45e",
+        "type": "ui-page",
+        "name": "Industrial Pump Historical Data",
+        "ui": "b69ecc32c2dc814f",
+        "path": "/historical-trends",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "273b28ac5eb7cb83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 5,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "2ebc0c408a51faed",
+        "type": "ui-group",
+        "name": "WP-001 Historical Data",
+        "page": "6abab75c363fb45e",
+        "width": "12",
+        "height": "12",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "fb2921c8bc7a6d1b",
+        "type": "ui-group",
+        "name": "Multi Unit Overview",
+        "page": "5e9471cccae470e4",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "42a50f711b58f1fd",
+        "type": "ui-group",
+        "name": "Bottom Navigation",
+        "page": "5e9471cccae470e4",
+        "width": "12",
+        "height": 1,
+        "order": 3,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "5e92feab3429ab82",
+        "type": "ui-group",
+        "name": "Button Navigation",
+        "page": "ecf535a92883e88a",
+        "width": "12",
+        "height": 1,
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "bf10dd20ef641da1",
+        "type": "ui-page",
+        "name": "Equipment Monitoring Detail",
+        "ui": "b69ecc32c2dc814f",
+        "path": "/equipment-monitoring-detail",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "273b28ac5eb7cb83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 6,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "db766450317e758a",
+        "type": "ui-group",
+        "name": "Equipment Detail Information",
+        "page": "bf10dd20ef641da1",
+        "width": "12",
+        "height": "10",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "29a60bcf6385560f",
+        "type": "ui-group",
+        "name": "Button Navigation",
+        "page": "bf10dd20ef641da1",
+        "width": "12",
+        "height": 1,
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "86b013b5581bd6df",
+        "type": "ui-page",
+        "name": "Trend Equipment Selection",
+        "ui": "b69ecc32c2dc814f",
+        "path": "/trend-equipment-selection",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "273b28ac5eb7cb83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 7,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "93644c10eedcf8bf",
+        "type": "ui-group",
+        "name": "Trend Equipment Selection",
+        "page": "86b013b5581bd6df",
+        "width": "12",
+        "height": "10",
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "da8212fdddc780ba",
+        "type": "ui-group",
+        "name": "Button Navigation",
+        "page": "86b013b5581bd6df",
+        "width": "12",
+        "height": 1,
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "8c2e39f2b7bfee21",
+        "type": "ui-page",
+        "name": "Login",
+        "ui": "b69ecc32c2dc814f",
+        "path": "/login",
+        "icon": "log-in",
+        "layout": "grid",
+        "theme": "273b28ac5eb7cb83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "0f0c0f88b39e48d3",
+        "type": "ui-group",
+        "name": "Login PumpCare",
+        "page": "8c2e39f2b7bfee21",
+        "width": "12",
+        "height": "12",
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "2adfcc13e4da4d23",
+        "type": "ui-spacer",
+        "group": "2ff98906395c1681",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 7,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "b7eb6471fbba8696",
+        "type": "ui-gauge",
+        "z": "c4bf0aedfb7bc869",
+        "name": "temperature",
+        "group": "ad922091195ccb70",
+        "order": 8,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "temperature",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "thermometer",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "60",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "50",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "120",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 510,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ea593c18c2762c61",
+        "type": "ui-gauge",
+        "z": "c4bf0aedfb7bc869",
+        "name": "vibration",
+        "group": "ad922091195ccb70",
+        "order": 9,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Vibration",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "mm/s",
+        "icon": "vibrate",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "5",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "10",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "20",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 500,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5ac8dd19e05d4c59",
+        "type": "ui-gauge",
+        "z": "c4bf0aedfb7bc869",
+        "name": "current",
+        "group": "ad922091195ccb70",
+        "order": 10,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Current",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "A",
+        "icon": "current-ac",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "15",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "22",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "30",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 500,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a2b581d05fcf838a",
+        "type": "inject",
+        "z": "c4bf0aedfb7bc869",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 280,
+        "wires": [
+            [
+                "9dd1a349357de1eb"
+            ]
+        ]
+    },
+    {
+        "id": "9dd1a349357de1eb",
+        "type": "function",
+        "z": "c4bf0aedfb7bc869",
+        "name": "function 1",
+        "func": "\n// =====================================\n// INDUSTRIAL PUMP MONITORING\n// NORMAL MODE - SIMULATION\n// =====================================\n\n// Update waktu terakhir data diterima\nglobal.set(\"pumpLastSeen\", Date.now());\n\n// =====================================\n// SIMULASI PARAMETER WP-001\n// =====================================\n\n// Temperatur NORMAL 75-85°C\nlet temperature = Number((75 + Math.random() * 10).toFixed(2));\n\n// Vibrasi NORMAL 2.0-2.8 mm/s\nlet vibration = Number((2.0 + Math.random() * 0.8).toFixed(2));\n\n// Arus NORMAL 10-12 A\nlet current = Number((10.0 + Math.random() * 2.0).toFixed(2));\n\n// =====================================\n// ANALISIS KONDISI POMPA\n// =====================================\n\nlet health = \"NORMAL\";\nlet alarm = \"Pump Operating Normally\";\n\nif (\n    temperature > 90 ||\n    vibration >= 3.8 ||\n    current >= 13.8\n) {\n    health = \"CRITICAL\";\n    alarm = \"CRITICAL ALARM - Immediate Pump Inspection Required!\";\n}\nelse if (\n    temperature > 85 ||\n    vibration >= 3 ||\n    current >= 13\n) {\n    health = \"WARNING\";\n    alarm = \"WARNING - Abnormal Pump Parameter Detected!\";\n}\n\n// =====================================\n// TIMESTAMP\n// =====================================\n\nlet now = Date.now();\n\n// =====================================\n// SIMPAN DATA WP-001\n// UNTUK DASHBOARD MULTI-UNIT\n// =====================================\n\nglobal.set(\"wp001Data\", {\n    id: \"WP-001\",\n    location: \"Sump Misano\",\n    temperature: temperature,\n    vibration: vibration,\n    current: current,\n    health: health,\n    alarm: alarm,\n    timestamp: now,\n    dataSource: \"SIMULATION\"\n});\n\n// =====================================\n// OUTPUT 1-9 SESUAI WIRING AWAL\n// JANGAN UBAH URUTAN OUTPUT\n// =====================================\n\nreturn [\n    { payload: temperature },                              // 1 Temperature\n    { payload: vibration },                               // 2 Vibration\n    { topic: \"Current\", payload: current, timestamp: now }, // 3 Current + Trend\n    { payload: \"Pump Health Status: \" + health },          // 4 Pump Health\n    { payload: alarm },                                    // 5 Alarm\n    { topic: \"Temperature\", payload: temperature, timestamp: now }, // 6 Temperature Trend\n    { topic: \"Vibration\", payload: vibration, timestamp: now },     // 7 Vibration Trend\n    { payload: new Date(now).toLocaleString(\"id-ID\") },    // 8 Last Update\n    { payload: \"ONLINE\" }                                  // 9 Connectivity Status\n];\n",
+        "outputs": 9,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 280,
+        "wires": [
+            [
+                "b7eb6471fbba8696",
+                "58c2e5ee189eefe4"
+            ],
+            [
+                "ea593c18c2762c61",
+                "c3f85722df4f602b"
+            ],
+            [
+                "5ac8dd19e05d4c59",
+                "26d9137a7b57fac4",
+                "ee086480d6f07ed4"
+            ],
+            [
+                "a9d9baf611c70ec1"
+            ],
+            [
+                "14a4dd2775092c02",
+                "228af0a025965d61"
+            ],
+            [
+                "24effd316e99de4e"
+            ],
+            [
+                "4a187ae2eeeb6d5e"
+            ],
+            [
+                "1bc1c43ad87ce68f"
+            ],
+            [
+                "4a5d7ac63baf974e"
+            ]
+        ]
+    },
+    {
+        "id": "a9d9baf611c70ec1",
+        "type": "ui-text",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "name": "pump_health",
+        "label": "Pump Health Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 510,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "24effd316e99de4e",
+        "type": "ui-chart",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "name": "temperature_trend",
+        "label": "Temperature Trend",
+        "order": 11,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Time",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Temperature (°C)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "50",
+        "ymax": "80",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "4",
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 530,
+        "y": 520,
+        "wires": [
+            [
+                "09ca4573d608f65f"
+            ]
+        ]
+    },
+    {
+        "id": "4a187ae2eeeb6d5e",
+        "type": "ui-chart",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "name": "vibration_trend",
+        "label": "Vibration Trend",
+        "order": 12,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Vibration (mm/s)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "10",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "4",
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 520,
+        "y": 580,
+        "wires": [
+            [
+                "5515e698b359c515"
+            ]
+        ]
+    },
+    {
+        "id": "26d9137a7b57fac4",
+        "type": "ui-chart",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "name": "current_trend",
+        "label": "Current Trend",
+        "order": 13,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Time",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "\tCurrent (A)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "4",
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 530,
+        "y": 640,
+        "wires": [
+            [
+                "cd4177265d83e3aa"
+            ]
+        ]
+    },
+    {
+        "id": "cf2793ceffc95491",
+        "type": "ui-text",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "dashboard_title",
+        "label": "PumpCare",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "Industrial Pump Monitoring System",
+        "valueType": "str",
+        "x": 140,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "2afcd9fc8ef61d07",
+        "type": "ui-text",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "unit_id",
+        "label": "Unit ID",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "WP-001",
+        "valueType": "str",
+        "x": 330,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "ca0796d851e671f3",
+        "type": "ui-text",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "location",
+        "label": "Location",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "Sump Misano",
+        "valueType": "str",
+        "x": 340,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "c81fa857d88989af",
+        "type": "ui-text",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "name": "operating_status",
+        "label": "Operating Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "RUNNING",
+        "valueType": "str",
+        "x": 370,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "1bc1c43ad87ce68f",
+        "type": "ui-text",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "name": "last_update",
+        "label": "Last Update",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 350,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "4a5d7ac63baf974e",
+        "type": "ui-text",
+        "z": "c4bf0aedfb7bc869",
+        "group": "ad922091195ccb70",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "connectivity_status",
+        "label": "Connectivity Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 550,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "36e7d42625229976",
+        "type": "inject",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Connectivity Watchdog",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "watchdog",
+        "payload": "",
+        "payloadType": "date",
+        "x": 190,
+        "y": 980,
+        "wires": [
+            [
+                "154a1c081d2c224b"
+            ]
+        ]
+    },
+    {
+        "id": "154a1c081d2c224b",
+        "type": "function",
+        "z": "c4bf0aedfb7bc869",
+        "name": "function 2",
+        "func": "\nlet lastSeen = global.get(\"pumpLastSeen\");\nlet now = Date.now();\n\nif (!lastSeen) {\n    msg.payload = \"OFFLINE\";\n} else {\n    let elapsed = now - lastSeen;\n\n    if (elapsed <= 10000) {\n        msg.payload = \"ONLINE\";\n    } else if (elapsed <= 15000) {\n        msg.payload = \"STALE DATA\";\n    } else {\n        msg.payload = \"OFFLINE\";\n    }\n}\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 980,
+        "wires": [
+            [
+                "4a5d7ac63baf974e"
+            ]
+        ]
+    },
+    {
+        "id": "c3f85722df4f602b",
+        "type": "ui-gauge",
+        "z": "c4bf0aedfb7bc869",
+        "name": "vibration_detail",
+        "group": "2ff98906395c1681",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Vibration",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "mm/s",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "3",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "3.8",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "20",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1080,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ee086480d6f07ed4",
+        "type": "ui-gauge",
+        "z": "c4bf0aedfb7bc869",
+        "name": "current_detail",
+        "group": "2ff98906395c1681",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Current",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "A",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "13",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "13.8",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "30",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1080,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "14a4dd2775092c02",
+        "type": "function",
+        "z": "c4bf0aedfb7bc869",
+        "name": "format_alarm_event",
+        "func": "\n// Ambil pesan alarm dari Function 1\nlet alarm = String(msg.payload || \"\");\n\n// Simpan riwayat alarm\nlet history = flow.get(\"pumpAlarmHistory\") || [];\nlet lastAlarm = flow.get(\"lastPumpAlarm\") || \"\";\n\n// Jika kondisi normal, reset status alarm terakhir\nif (alarm.includes(\"Operating Normally\")) {\n    flow.set(\"lastPumpAlarm\", \"\");\n    return null;\n}\n\n// Hindari pencatatan berulang setiap 5 detik\nif (alarm === lastAlarm) {\n    return null;\n}\n\nlet status = alarm.includes(\"CRITICAL\") ? \"CRITICAL\" : \"WARNING\";\n\n// Tambahkan event baru\nhistory.unshift({\n    timestamp: new Date().toLocaleString(\"id-ID\"),\n    equipment_id: \"WP-001\",\n    status: status,\n    event: alarm,\n    acknowledgement: \"Unacknowledged\"\n});\n\n// Maksimal 50 riwayat\nhistory = history.slice(0, 50);\n\nflow.set(\"pumpAlarmHistory\", history);\nflow.set(\"lastPumpAlarm\", alarm);\n\n// Kirim seluruh riwayat ke tabel\nmsg.payload = history;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 1060,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "09ca4573d608f65f",
+        "type": "ui-chart",
+        "z": "c4bf0aedfb7bc869",
+        "group": "2ebc0c408a51faed",
+        "name": "temperature_trend_chart",
+        "label": "Temperature Trend",
+        "order": 2,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Time",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Temperature (°C)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 910,
+        "y": 1060,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5515e698b359c515",
+        "type": "ui-chart",
+        "z": "c4bf0aedfb7bc869",
+        "group": "2ebc0c408a51faed",
+        "name": "vibration_trend_chart",
+        "label": "Vibration Trend",
+        "order": 3,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Time",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Vibration (mm/s)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 920,
+        "y": 1000,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cd4177265d83e3aa",
+        "type": "ui-chart",
+        "z": "c4bf0aedfb7bc869",
+        "group": "2ebc0c408a51faed",
+        "name": "current_trend_chart",
+        "label": "Current Trend",
+        "order": 4,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Time",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Current (A)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 1010,
+        "y": 940,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f4aa810ed7be4d8e",
+        "type": "inject",
+        "z": "c4bf0aedfb7bc869",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 160,
+        "wires": [
+            [
+                "b550624908105bd2"
+            ]
+        ]
+    },
+    {
+        "id": "b550624908105bd2",
+        "type": "function",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Generate Multi Unit Data",
+        "func": "\n// =====================================\n// PUMPCARE - MULTI UNIT DASHBOARD\n// WP-001 DATA DARI MONITORING UTAMA\n// WP-002, WP-003, WP-004 SIMULASI\n// =====================================\n\nconst now = Date.now();\n\n// =====================================\n// AMBIL DATA WP-001\n// DARI GLOBAL CONTEXT\n// =====================================\n\nconst wp001Data = global.get(\"wp001Data\");\nconst lastSeen = global.get(\"pumpLastSeen\");\n\nlet wp001;\n\nif (wp001Data) {\n    const isOnline = lastSeen &&\n        (now - lastSeen <= 15000);\n\n    wp001 = {\n        unit_id: \"WP-001\",\n        location: wp001Data.location || \"Sump Misano\",\n        temperature: wp001Data.temperature,\n        vibration: wp001Data.vibration,\n        current: wp001Data.current,\n        status: wp001Data.health || \"NO DATA\",\n        connectivity: isOnline ? \"ONLINE\" : \"OFFLINE\",\n        timestamp: new Date(wp001Data.timestamp)\n            .toLocaleString(\"id-ID\"),\n        data_source: \"SIMULATION - WP-001\"\n    };\n} else {\n    wp001 = {\n        unit_id: \"WP-001\",\n        location: \"Sump Misano\",\n        temperature: null,\n        vibration: null,\n        current: null,\n        status: \"NO DATA\",\n        connectivity: \"OFFLINE\",\n        timestamp: \"-\",\n        data_source: \"WAITING FOR DATA\"\n    };\n}\n\n// =====================================\n// SIMULASI WP-002, WP-003, WP-004\n// =====================================\n\nconst otherUnits = [\n    {\n        unit_id: \"WP-002\",\n        location: \"Sump Misano\",\n        temperature: 82.5,\n        vibration: 2.6,\n        current: 11.5,\n        status: \"NORMAL\",\n        connectivity: \"ONLINE\"\n    },\n    {\n        unit_id: \"WP-003\",\n        location: \"Sump Victoria\",\n        temperature: 87.5,\n        vibration: 3.2,\n        current: 13.2,\n        status: \"WARNING\",\n        connectivity: \"ONLINE\"\n    },\n    {\n        unit_id: \"WP-004\",\n        location: \"Sump Barat\",\n        temperature: 92.0,\n        vibration: 4.1,\n        current: 14.2,\n        status: \"CRITICAL\",\n        connectivity: \"ONLINE\"\n    }\n].map(unit => ({\n    ...unit,\n    timestamp: new Date(now).toLocaleString(\"id-ID\"),\n    data_source: \"SIMULATION\"\n}));\n\n// =====================================\n// GABUNGKAN 4 UNIT\n// =====================================\n\nmsg.payload = [wp001, ...otherUnits];\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 160,
+        "wires": [
+            [
+                "6f1fdb42c56c174f",
+                "1609aa2925ac3a01",
+                "062bddcad44de062",
+                "3234544eaa5caaeb"
+            ]
+        ]
+    },
+    {
+        "id": "6f1fdb42c56c174f",
+        "type": "debug",
+        "z": "c4bf0aedfb7bc869",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "1609aa2925ac3a01",
+        "type": "ui-table",
+        "z": "c4bf0aedfb7bc869",
+        "group": "",
+        "name": "multi_unit_table",
+        "label": "MULTI UNIT MONITORING",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "maxrows": "3",
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "className": "",
+        "x": 660,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "062bddcad44de062",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "fb2921c8bc7a6d1b",
+        "page": "",
+        "ui": "",
+        "name": "multi_unit_dashboard",
+        "order": 1,
+        "width": "0",
+        "height": "0",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"plantcare\">\n    <header class=\"header\">\n      <div class=\"brand\">\n        <span class=\"logo\">⚙</span>\n        <span>PumpCare — Equipment Monitoring</span>\n      </div>\n      <span class=\"site\">Plant ASMI</span>\n    </header>\n\n    <main class=\"content\">\n\n      <section class=\"summary\">\n        <div class=\"summary-card\">\n          <span>TOTAL POMPA</span>\n          <strong>{{ units.length }}</strong>\n        </div>\n        <div class=\"summary-card\">\n          <span>BEROPERASI / NORMAL</span>\n          <strong class=\"green\">{{ countStatus('NORMAL') }}</strong>\n        </div>\n        <div class=\"summary-card\">\n          <span>PERINGATAN</span>\n          <strong class=\"orange\">{{ countStatus('WARNING') }}</strong>\n        </div>\n        <div class=\"summary-card\">\n          <span>GANGGUAN</span>\n          <strong class=\"red\">{{ countStatus('CRITICAL') }}</strong>\n        </div>\n      </section>\n\n      <h3>Equipment Monitoring</h3>\n\n      <section class=\"pump-grid\">\n        <article v-for=\"unit in units\" :key=\"unit.unit_id\"\n                 class=\"pump-card\">\n          <div class=\"pump-heading\">\n            <span class=\"dot\" :class=\"unit.status.toLowerCase()\"></span>\n            <b>{{ unit.unit_id }}</b>\n            <span class=\"status\" :class=\"unit.status.toLowerCase()\">\n              {{ unit.status }}\n            </span>\n          </div>\n\n          <p class=\"location\">{{ unit.location }}</p>\n\n          <div class=\"metric\">\n            <span>TEMPERATURE</span>\n            <strong>{{ unit.temperature }} °C</strong>\n          </div>\n\n          <div class=\"metric\">\n            <span>VIBRATION</span>\n            <strong>{{ unit.vibration }} mm/s</strong>\n          </div>\n\n          <div class=\"metric\">\n            <span>CURRENT</span>\n            <strong>{{ unit.current }} A</strong>\n          </div>\n\n          <div class=\"source\">\n            {{ unit.connectivity }} · {{ unit.data_source }}\n          </div>\n        </article>\n      </section>\n    </main>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return { units: [] }\n  },\n  watch: {\n    msg: {\n      immediate: true,\n      handler(msg) {\n        if (msg && Array.isArray(msg.payload)) {\n          this.units = msg.payload\n        }\n      }\n    }\n  },\n  methods: {\n    countStatus(status) {\n      return this.units.filter(u => u.status === status).length\n    }\n  }\n}\n</script>\n\n<style>\n.plantcare {\n  width: 100%;\n  max-width: 1200px;\n  margin: 0 auto;\n  box-sizing: border-box;\n  background: #081426;\n  color: #f8fafc;\n  font-family: Arial, sans-serif;\n  min-height: 600px;\n  padding-bottom: 24px;\n}\n\n.header {\n  min-height: 70px;\n  background: #111e32;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 0 28px;\n  gap: 12px;\n}\n\n.brand {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  font-size: 20px;\n  font-weight: bold;\n}\n\n.logo {\n  color: #f59e0b;\n  font-size: 30px;\n}\n\n.site {\n  background: #1a2a43;\n  color: #cbd5e1;\n  padding: 10px 20px;\n  border-radius: 20px;\n  font-size: 12px;\n}\n\n.content {\n  padding: 24px 28px;\n}\n\n.content h2 {\n  font-size: 20px;\n  margin: 0 0 20px;\n}\n\n.content h3 {\n  font-size: 17px;\n  margin: 28px 0 16px;\n}\n\n.summary {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(0, 1fr));\n  gap: 14px;\n}\n\n.summary-card {\n  background: #17263e;\n  border-radius: 9px;\n  padding: 18px;\n  min-height: 75px;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  gap: 10px;\n}\n\n.summary-card span,\n.metric span {\n  color: #94a3b8;\n  font-size: 12px;\n}\n\n.summary-card strong {\n  font-size: 27px;\n}\n\n.green { color: #22c55e; }\n.orange { color: #f59e0b; }\n.red { color: #ef4444; }\n\n.pump-grid {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(0, 1fr));\n  gap: 20px;\n  width: 100%;\n  align-items: stretch;\n  box-sizing: border-box;\n}\n\n.pump-card {\n  background: #17263e;\n  border-radius: 10px;\n  padding: 20px;\n  min-width: 0;\n}\n\n.pump-heading {\n  display: flex;\n  align-items: center;\n  gap: 9px;\n}\n\n.pump-heading b {\n  font-size: 15px;\n}\n\n.dot {\n  width: 11px;\n  height: 11px;\n  border-radius: 50%;\n  background: #22c55e;\n  flex-shrink: 0;\n}\n\n.dot.warning { background: #f59e0b; }\n.dot.critical { background: #ef4444; }\n\n.status {\n  margin-left: auto;\n  font-size: 12px;\n  font-weight: bold;\n}\n\n.status.normal { color: #22c55e; }\n.status.warning { color: #f59e0b; }\n.status.critical { color: #ef4444; }\n\n.location {\n  color: #94a3b8;\n  margin: 8px 0 24px;\n  font-size: 14px;\n}\n\n.metric {\n  display: flex;\n  flex-direction: column;\n  gap: 7px;\n  margin-bottom: 20px;\n}\n\n.metric strong {\n  font-size: 23px;\n}\n\n.source {\n  color: #94a3b8;\n  font-size: 11px;\n  border-top: 1px solid #334155;\n  padding-top: 14px;\n}\n\n@media (max-width: 850px) {\n  .pump-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n  .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n}\n\n@media (max-width: 550px) {\n  .pump-grid { grid-template-columns: 1fr; }\n  .content { padding: 16px; }\n  .header { padding: 12px 16px; }\n  .brand { font-size: 15px; }\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 200,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e7814ea8ab969055",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Page Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1100,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "32d1753968d9b50b",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "42a50f711b58f1fd",
+        "page": "",
+        "ui": "",
+        "name": "Bottom Navigation",
+        "order": 1,
+        "width": "12",
+        "height": "1",
+        "head": "",
+        "format": "<template>\n  <div class=\"bottom-nav\">\n    <button @click=\"navigate('Dashboard')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⌂</span>\n      <span>Dashboard</span>\n    </button>\n\n    <button @click=\"navigate('Equipment Monitoring Detail')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⚙</span>\n      <span>Equipment</span>\n    </button>\n\n    <button @click=\"navigate('Alarm & Event')\" class=\"nav-item\">\n      <span class=\"nav-icon\">♧</span>\n      <span>Alarm</span>\n    </button>\n\n    <button @click=\"navigate('Trend Equipment Selection')\" class=\"nav-item\">\n      <span class=\"nav-icon\">▥</span>\n      <span>Trends</span>\n    </button>\n  </div>\n</template>\n\n<script>\nexport default {\n  methods: {\n    navigate(page) {\n      this.send({\n        payload: {\n          page: page\n        }\n      });\n    }\n  }\n}\n</script>\n\n<style>\n.bottom-nav {\n  display: flex;\n  justify-content: space-around;\n  align-items: center;\n  width: 100%;\n  background: #17263e;\n  border-top: 1px solid #334155;\n  padding: 12px 4px;\n  border-radius: 10px;\n  box-sizing: border-box;\n}\n\n.nav-item {\n  flex: 1;\n  border: none;\n  background: transparent;\n  color: #94a3b8;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 5px;\n  font-size: 12px;\n  cursor: pointer;\n}\n\n.nav-icon {\n  font-size: 21px;\n}\n\n.nav-item:first-child {\n  color: #38bdf8;\n}\n</style>",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 870,
+        "y": 460,
+        "wires": [
+            [
+                "e7814ea8ab969055"
+            ]
+        ]
+    },
+    {
+        "id": "e28114e857188ccb",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "2ff98906395c1681",
+        "page": "",
+        "ui": "",
+        "name": "equipment_detail_header",
+        "order": 1,
+        "width": "12",
+        "height": "4",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"equipment-header\">\n\n    <div class=\"back-section\">\n      <button class=\"back-button\" @click=\"goBack\">\n        ← Back to Equipment Selection\n      </button>\n    </div>\n\n    <div class=\"header-title\">\n      <div>\n        <h2>Detail Equipment — WP-001</h2>\n        <p>PumpCare — Equipment Monitoring</p>\n      </div>\n      <span class=\"site-label\">Plant ASMI</span>\n    </div>\n\n    <div class=\"equipment-identity\">\n      <div>\n        <h3>WP-001 — Industrial Pump</h3>\n        <p>Equipment Location: Sump Misano</p>\n      </div>\n      <span class=\"unit-id\">WP-001</span>\n    </div>\n\n  </div>\n</template>\n\n<script>\nexport default {\n  methods: {\n    goBack() {\n      this.send({\n        payload: {\n          page: \"Equipment Monitoring Detail\"\n        }\n      });\n    }\n  }\n}\n</script>\n\n<style>\n.equipment-header {\n  width: 100%;\n  box-sizing: border-box;\n  color: #f8fafc;\n  font-family: Arial, sans-serif;\n}\n\n.back-section {\n  margin-bottom: 12px;\n}\n\n.back-button {\n  background: #1e3150;\n  color: #38bdf8;\n  border: 1px solid #334155;\n  padding: 9px 16px;\n  border-radius: 7px;\n  font-size: 13px;\n  font-weight: bold;\n  cursor: pointer;\n}\n\n.back-button:hover {\n  background: #263e60;\n}\n\n.header-title {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 12px 18px;\n  background: #101d32;\n  border-radius: 8px;\n  margin-bottom: 4px;\n}\n\n.header-title h2 {\n  font-size: 20px;\n  margin: 0 0 5px;\n}\n\n.header-title p {\n  font-size: 12px;\n  color: #94a3b8;\n  margin: 0;\n}\n\n.site-label {\n  background: #1e3150;\n  padding: 8px 14px;\n  border-radius: 20px;\n  font-size: 12px;\n}\n\n.equipment-identity {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 8px 18px;\n  margin-top: 0;\n  background: #17263e;\n  border-radius: 8px;\n}\n\n.equipment-identity h3 {\n  margin: 0 0 6px;\n  font-size: 17px;\n}\n\n.equipment-identity p {\n  margin: 0;\n  color: #94a3b8;\n  font-size: 12px;\n}\n\n.unit-id {\n  color: #38bdf8;\n  font-weight: bold;\n  font-size: 14px;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1010,
+        "y": 580,
+        "wires": [
+            [
+                "7d7dcd94b88dd6d8"
+            ]
+        ]
+    },
+    {
+        "id": "c9389fa5c079ee7b",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "2ff98906395c1681",
+        "page": "",
+        "ui": "",
+        "name": "equipment_information_panel",
+        "order": 2,
+        "width": "12",
+        "height": "2",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"equipment-info-panel\">\n    <div class=\"info-heading\">\n      <h3>Equipment Information</h3>\n      <span class=\"info-status\">\n        <span class=\"status-dot\"></span>\n        RUNNING\n      </span>\n    </div>\n\n    <div class=\"info-row\">\n      <span>Operating Status</span>\n      <strong>RUNNING</strong>\n    </div>\n  </div>\n</template>\n\n<style>\n.equipment-info-panel {\n  width: 100%;\n  box-sizing: border-box;\n  background: #17263E;\n  color: #F8FAFC;\n  padding: 18px 22px;\n  border: 1px solid #334155;\n  border-radius: 8px;\n  font-family: Arial, sans-serif;\n}\n\n.info-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 14px;\n}\n\n.info-heading h3 {\n  margin: 0;\n  font-size: 17px;\n  font-weight: 600;\n}\n\n.info-status {\n  color: #4ADE80;\n  font-size: 12px;\n  font-weight: bold;\n}\n\n.status-dot {\n  display: inline-block;\n  width: 8px;\n  height: 8px;\n  background: #22C55E;\n  border-radius: 50%;\n  margin-right: 6px;\n}\n\n.info-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 11px 0;\n  border-top: 1px solid #334155;\n  font-size: 14px;\n}\n\n.info-row span {\n  color: #94A3B8;\n}\n\n.info-row strong {\n  color: #F8FAFC;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1030,
+        "y": 640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "58c2e5ee189eefe4",
+        "type": "ui-gauge",
+        "z": "c4bf0aedfb7bc869",
+        "name": "temperature_detail",
+        "group": "2ff98906395c1681",
+        "order": 5,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "temperature",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "thermometer",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "60",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "64",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "120",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1090,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "228af0a025965d61",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "2ff98906395c1681",
+        "page": "",
+        "ui": "",
+        "name": "alarm_panel",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "\n<template>\n  <div class=\"alarm-panel\">\n    <div class=\"alarm-header\">\n      <div>\n        <h3>Alarm &amp; Notification</h3>\n        <p>Industrial Pump — WP-001</p>\n      </div>\n      <span class=\"live-status\">● LIVE</span>\n    </div>\n\n    <div class=\"alarm-content\">\n      <div class=\"alarm-indicator\" :class=\"alarmClass\">\n        <span class=\"status-dot\"></span>\n        <div>\n          <strong>{{ alarmStatus }}</strong>\n          <p>{{ alarmMessage }}</p>\n        </div>\n        <span class=\"alarm-time\">{{ alarmTime }}</span>\n      </div>\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return {\n      alarmMessage: \"Waiting for pump data...\",\n      alarmStatus: \"NO DATA\",\n      alarmClass: \"normal\",\n      alarmTime: \"--:--:--\"\n    }\n  },\n  watch: {\n    msg: {\n      immediate: true,\n      handler(msg) {\n        if (!msg || msg.payload === undefined) return;\n\n        const message = String(msg.payload);\n        this.alarmMessage = message;\n        this.alarmTime = new Date().toLocaleTimeString(\"id-ID\");\n\n        if (message.includes(\"CRITICAL\")) {\n          this.alarmStatus = \"CRITICAL\";\n          this.alarmClass = \"critical\";\n        } else if (message.includes(\"WARNING\")) {\n          this.alarmStatus = \"WARNING\";\n          this.alarmClass = \"warning\";\n        } else {\n          this.alarmStatus = \"NORMAL\";\n          this.alarmClass = \"normal\";\n        }\n      }\n    }\n  }\n}\n</script>\n\n<style>\n.alarm-panel {\n  width: 100%;\n  box-sizing: border-box;\n  background: #17263e;\n  color: #f8fafc;\n  padding: 20px;\n  border-radius: 10px;\n  font-family: Arial, sans-serif;\n}\n\n.alarm-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 18px;\n}\n\n.alarm-header h3 {\n  margin: 0 0 6px;\n  font-size: 20px;\n}\n\n.alarm-header p {\n  margin: 0;\n  color: #94a3b8;\n  font-size: 13px;\n}\n\n.live-status {\n  color: #22c55e;\n  font-size: 12px;\n  font-weight: bold;\n}\n\n.alarm-indicator {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  padding: 16px;\n  border-radius: 8px;\n  background: #1e304b;\n  border-left: 4px solid #22c55e;\n}\n\n.alarm-indicator.critical {\n  border-left-color: #ef4444;\n}\n\n.alarm-indicator.warning {\n  border-left-color: #f59e0b;\n}\n\n.status-dot {\n  width: 10px;\n  height: 10px;\n  flex-shrink: 0;\n  border-radius: 50%;\n  background: #22c55e;\n}\n\n.critical .status-dot {\n  background: #ef4444;\n}\n\n.warning .status-dot {\n  background: #f59e0b;\n}\n\n.alarm-indicator strong {\n  font-size: 14px;\n}\n\n.alarm-indicator p {\n  margin: 5px 0 0;\n  color: #cbd5e1;\n  font-size: 14px;\n}\n\n.alarm-time {\n  margin-left: auto;\n  color: #94a3b8;\n  font-size: 12px;\n  white-space: nowrap;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 990,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "281f02e321b39138",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "29a60bcf6385560f",
+        "page": "",
+        "ui": "",
+        "name": "Bottom Navigation",
+        "order": 1,
+        "width": "12",
+        "height": "1",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"bottom-nav\">\n    <button @click=\"navigate('Dashboard')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⌂</span>\n      <span>Dashboard</span>\n    </button>\n\n    <button @click=\"navigate('Equipment Monitoring Detail')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⚙</span>\n      <span>Equipment</span>\n    </button>\n\n    <button @click=\"navigate('Alarm & Event')\" class=\"nav-item\">\n      <span class=\"nav-icon\">♧</span>\n      <span>Alarm</span>\n    </button>\n\n    <button @click=\"navigate('Trend Equipment Selection')\" class=\"nav-item\">\n      <span class=\"nav-icon\">▥</span>\n      <span>Trends</span>\n    </button>\n  </div>\n</template>\n\n<script>\nexport default {\n  methods: {\n    navigate(page) {\n      this.send({\n        payload: {\n          page: page\n        }\n      });\n    }\n  }\n}\n</script>\n\n<style>\n.bottom-nav {\n  display: flex;\n  justify-content: space-around;\n  align-items: center;\n  width: 100%;\n  background: #17263e;\n  border-top: 1px solid #334155;\n  padding: 12px 4px;\n  border-radius: 10px;\n  box-sizing: border-box;\n}\n\n.nav-item {\n  flex: 1;\n  border: none;\n  background: transparent;\n  color: #94a3b8;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 5px;\n  font-size: 12px;\n  cursor: pointer;\n}\n\n.nav-icon {\n  font-size: 21px;\n}\n\n/* Equipment aktif pada halaman ini */\n.nav-item:nth-child(2) {\n  color: #38bdf8;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 870,
+        "y": 400,
+        "wires": [
+            [
+                "fcd41143d4b79c0c"
+            ]
+        ]
+    },
+    {
+        "id": "fcd41143d4b79c0c",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Page Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1100,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "3234544eaa5caaeb",
+        "type": "function",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Alarm History Processor",
+        "func": "\n// =====================================\n// PUMPCARE - ALARM HISTORY PROCESSOR\n// MULTI UNIT WP-001 s.d. WP-004\n// =====================================\n\n// Terima data seluruh unit\nconst units = Array.isArray(msg.payload) ? msg.payload : [];\n\n// Ambil riwayat alarm\nlet history = flow.get(\"pumpAlarmHistory\") || [];\n\n// Ambil status terakhir masing-masing pompa\nlet previousStates = flow.get(\"pumpAlarmStates\") || {};\n\nconst now = new Date();\nlet newEvents = [];\n\nunits.forEach(unit => {\n    const equipmentId = unit.unit_id;\n    const status = String(unit.status || \"\").toUpperCase();\n\n    if (!equipmentId) return;\n\n    // Hanya WARNING dan CRITICAL\n    if (status !== \"WARNING\" && status !== \"CRITICAL\") {\n        previousStates[equipmentId] = status;\n        return;\n    }\n\n    // Cegah pencatatan berulang\n    if (previousStates[equipmentId] === status) {\n        return;\n    }\n\n    // Buat deskripsi alarm\n    let alarmDescription = \"\";\n\n    if (status === \"WARNING\") {\n        alarmDescription = \"Abnormal Pump Parameter Detected\";\n    } else {\n        alarmDescription = \"Immediate Pump Inspection Required\";\n    }\n\n    // Simpan event baru\n    newEvents.push({\n        timestamp: now.toLocaleString(\"id-ID\"),\n        equipment_id: equipmentId,\n        event: alarmDescription,\n        severity: status\n    });\n\n    // Perbarui status terakhir\n    previousStates[equipmentId] = status;\n});\n\n// Gabungkan event terbaru dengan riwayat\nhistory = [...newEvents.reverse(), ...history];\n\n// Maksimal 50 riwayat\nhistory = history.slice(0, 50);\n\n// Simpan ke flow context\nflow.set(\"pumpAlarmHistory\", history);\nflow.set(\"pumpAlarmStates\", previousStates);\n\n// Kirim data ke tabel\nmsg.payload = history;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 770,
+        "y": 280,
+        "wires": [
+            [
+                "6f8d2d22de9618a3"
+            ]
+        ]
+    },
+    {
+        "id": "6f8d2d22de9618a3",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "d59e94daf4a6a5d1",
+        "page": "",
+        "ui": "",
+        "name": "alarm_list_figma",
+        "order": 1,
+        "width": "12",
+        "height": "12",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"alarm-page\">\n    <div class=\"alarm-header\">\n      <div class=\"header-title\">Alarm List</div>\n      <div class=\"site-label\">Plant ASMI</div>\n    </div>\n\n    <div class=\"alarm-content\">\n      <h2>Daftar Alarm</h2>\n\n      <div class=\"filter-row\">\n        <button\n          v-for=\"filter in filters\"\n          :key=\"filter.value\"\n          @click=\"activeFilter = filter.value\"\n          :class=\"['filter-btn', filter.value, { selected: activeFilter === filter.value }]\"\n        >\n          {{ filter.label }}\n        </button>\n      </div>\n\n      <div class=\"table-wrap\">\n        <table>\n          <thead>\n            <tr>\n              <th>Waktu</th>\n              <th>Equipment</th>\n              <th>Alarm</th>\n              <th>Severity</th>\n            </tr>\n          </thead>\n\n          <tbody>\n            <tr v-for=\"(item, index) in filteredAlarms\" :key=\"index\">\n              <td>{{ item.timestamp }}</td>\n              <td class=\"equipment\">{{ item.equipment_id }}</td>\n              <td>{{ item.event }}</td>\n              <td>\n                <span :class=\"['severity', item.severity.toLowerCase()]\">\n                  {{ item.severity }}\n                </span>\n              </td>\n            </tr>\n\n            <tr v-if=\"filteredAlarms.length === 0\">\n              <td colspan=\"4\" class=\"empty\">\n                No alarm available\n              </td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <div class=\"total-info\">\n        Menampilkan {{ filteredAlarms.length }} alarm\n      </div>\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return {\n      alarms: [],\n      activeFilter: \"ALL\",\n      filters: [\n        { label: \"Semua\", value: \"ALL\" },\n        { label: \"Gangguan\", value: \"CRITICAL\" },\n        { label: \"Peringatan\", value: \"WARNING\" }\n      ]\n    }\n  },\n\n  watch: {\n    msg: {\n      immediate: true,\n      deep: true,\n      handler(msg) {\n        if (msg && Array.isArray(msg.payload)) {\n          this.alarms = msg.payload;\n        }\n      }\n    }\n  },\n\n  computed: {\n    filteredAlarms() {\n      if (this.activeFilter === \"ALL\") {\n        return this.alarms;\n      }\n\n      return this.alarms.filter(item =>\n        item.severity === this.activeFilter\n      );\n    }\n  }\n}\n</script>\n\n<style>\n.alarm-page {\n  width: 100%;\n  min-height: 620px;\n  background: #081426;\n  color: #f8fafc;\n  font-family: Arial, sans-serif;\n  box-sizing: border-box;\n  padding-bottom: 20px;\n}\n\n.alarm-header {\n  min-height: 58px;\n  background: #111e32;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 0 24px;\n  gap: 12px;\n}\n\n.back-label {\n  color: #94a3b8;\n  font-size: 13px;\n}\n\n.header-title {\n  font-size: 18px;\n  font-weight: bold;\n}\n\n.site-label {\n  background: #1b2c47;\n  border-radius: 20px;\n  padding: 9px 18px;\n  font-size: 12px;\n}\n\n.alarm-content {\n  padding: 30px 34px;\n}\n\n.alarm-content h2 {\n  font-size: 20px;\n  margin: 8px 0 26px;\n}\n\n.filter-row {\n  display: flex;\n  gap: 18px;\n  margin-bottom: 38px;\n  flex-wrap: wrap;\n}\n\n.filter-btn {\n  min-width: 110px;\n  padding: 13px 20px;\n  border: 1px solid transparent;\n  border-radius: 9px;\n  background: #17263e;\n  color: #94a3b8;\n  font-weight: bold;\n  cursor: pointer;\n}\n\n.filter-btn.selected.ALL {\n  background: #3b82f6;\n  color: white;\n}\n\n.filter-btn.selected.CRITICAL {\n  border: 2px solid #ef4444;\n  color: #ef4444;\n  background: #17263e;\n}\n\n.filter-btn.selected.WARNING {\n  background: #17263e;\n  border: 2px solid #f59e0b;\n  color: #f59e0b;\n}\n\n.table-wrap {\n  width: 100%;\n  overflow-x: auto;\n  background: #111e32;\n  border-radius: 9px;\n  min-height: 300px;\n}\n\ntable {\n  width: 100%;\n  border-collapse: collapse;\n  min-width: 650px;\n  text-align: left;\n}\n\nthead {\n  background: #1a2942;\n}\n\nth {\n  color: #94a3b8;\n  font-size: 13px;\n  padding: 17px 16px;\n  font-weight: bold;\n}\n\ntd {\n  padding: 17px 16px;\n  border-bottom: 1px solid #243650;\n  font-size: 13px;\n  color: #cbd5e1;\n}\n\n.equipment {\n  color: #f8fafc;\n  font-weight: bold;\n}\n\n.severity {\n  font-weight: bold;\n}\n\n.severity.critical {\n  color: #ef4444;\n}\n\n.severity.warning {\n  color: #f59e0b;\n}\n\n.empty {\n  text-align: center;\n  padding: 45px;\n  color: #94a3b8;\n}\n\n.total-info {\n  text-align: right;\n  color: #94a3b8;\n  font-size: 12px;\n  margin-top: 14px;\n}\n\n@media (max-width: 600px) {\n  .alarm-content {\n    padding: 20px 12px;\n  }\n\n  .alarm-header {\n    padding: 0 12px;\n  }\n\n  .filter-row {\n    gap: 8px;\n  }\n\n  .filter-btn {\n    min-width: 0;\n    flex: 1;\n    padding: 11px 8px;\n    font-size: 11px;\n  }\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1080,
+        "y": 780,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4dcf7acfd4e70561",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "5e92feab3429ab82",
+        "page": "",
+        "ui": "",
+        "name": "Bottom Navigation",
+        "order": 1,
+        "width": "12",
+        "height": "1",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"bottom-nav\">\n    <button @click=\"navigate('Dashboard')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⌂</span>\n      <span>Dashboard</span>\n    </button>\n\n    <button @click=\"navigate('Equipment Detail')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⚙</span>\n      <span>Equipment</span>\n    </button>\n\n    <button @click=\"navigate('Alarm & Event')\" class=\"nav-item\">\n      <span class=\"nav-icon\">♧</span>\n      <span>Alarm</span>\n    </button>\n\n    <button @click=\"navigate('Trend Equipment Selection')\" class=\"nav-item\">\n      <span class=\"nav-icon\">▥</span>\n      <span>Trends</span>\n    </button>\n  </div>\n</template>\n\n<script>\nexport default {\n  methods: {\n    navigate(page) {\n      this.send({\n        payload: {\n          page: page\n        }\n      });\n    }\n  }\n}\n</script>\n\n<style>\n.bottom-nav {\n  display: flex;\n  justify-content: space-around;\n  align-items: center;\n  width: 100%;\n  background: #17263e;\n  border-top: 1px solid #334155;\n  padding: 12px 4px;\n  border-radius: 10px;\n  box-sizing: border-box;\n}\n\n.nav-item {\n  flex: 1;\n  border: none;\n  background: transparent;\n  color: #94a3b8;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 5px;\n  font-size: 12px;\n  cursor: pointer;\n}\n\n.nav-icon {\n  font-size: 21px;\n}\n\n/* Alarm aktif pada halaman ini */\n.nav-item:nth-child(3) {\n  color: #38bdf8;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1030,
+        "y": 320,
+        "wires": [
+            [
+                "363552b9ab61ed93"
+            ]
+        ]
+    },
+    {
+        "id": "363552b9ab61ed93",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Page Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1260,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "eb8652635b6959e1",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "da8212fdddc780ba",
+        "page": "",
+        "ui": "",
+        "name": "Bottom Navigation",
+        "order": 1,
+        "width": "12",
+        "height": "1",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"bottom-nav\">\n    <button @click=\"navigate('Dashboard')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⌂</span>\n      <span>Dashboard</span>\n    </button>\n\n    <button @click=\"navigate('Equipment Monitoring Detail')\" class=\"nav-item\">\n      <span class=\"nav-icon\">⚙</span>\n      <span>Equipment</span>\n    </button>\n\n    <button @click=\"navigate('Alarm & Event')\" class=\"nav-item\">\n      <span class=\"nav-icon\">♧</span>\n      <span>Alarm</span>\n    </button>\n\n    <button @click=\"navigate('Trend Equipment Selection')\" class=\"nav-item\">\n      <span class=\"nav-icon\">▥</span>\n      <span>Trends</span>\n    </button>\n  </div>\n</template>\n\n<script>\nexport default {\n  methods: {\n    navigate(page) {\n      this.send({\n        payload: {\n          page: page\n        }\n      });\n    }\n  }\n}\n</script>\n\n<style>\n.bottom-nav {\n  display: flex;\n  justify-content: space-around;\n  align-items: center;\n  width: 100%;\n  background: #17263e;\n  border-top: 1px solid #334155;\n  padding: 12px 4px;\n  border-radius: 10px;\n  box-sizing: border-box;\n}\n\n.nav-item {\n  flex: 1;\n  border: none;\n  background: transparent;\n  color: #94a3b8;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 5px;\n  font-size: 12px;\n  cursor: pointer;\n}\n\n.nav-icon {\n  font-size: 21px;\n}\n\n/* Trend aktif pada halaman ini */\n.nav-item:nth-child(4) {\n  color: #38bdf8;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1310,
+        "y": 400,
+        "wires": [
+            [
+                "2c41d4e1157f3549"
+            ]
+        ]
+    },
+    {
+        "id": "2c41d4e1157f3549",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Page Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1540,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "d58b05054b11ae26",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "db766450317e758a",
+        "page": "",
+        "ui": "",
+        "name": "equipment_unit_list",
+        "order": 1,
+        "width": "12",
+        "height": "10",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"unit-list\">\n    <div class=\"list-heading\">\n      <div>\n        <h2>Equipment Selection</h2>\n        <p>Select equipment to view detailed monitoring</p>\n      </div>\n      <span class=\"site-label\">Plant ASMI</span>\n    </div>\n\n    <div class=\"unit-grid\">\n      <button\n        v-for=\"unit in units\"\n        :key=\"unit.id\"\n        class=\"unit-card\"\n        :class=\"{ 'disabled-card': unit.id !== 'WP-001' }\"\n        :disabled=\"unit.id !== 'WP-001'\"\n        @click=\"selectUnit(unit)\"\n      >\n        <div class=\"unit-top\">\n          <span class=\"unit-name\">{{ unit.id }}</span>\n          <span class=\"unit-status\" :class=\"unit.status.toLowerCase()\">\n            {{ unit.status }}\n          </span>\n        </div>\n\n        <p class=\"unit-type\">{{ unit.type }}</p>\n        <p class=\"unit-location\">{{ unit.location }}</p>\n\n        <div class=\"view-detail\">\n          {{ unit.id === 'WP-001' ? 'View Details →' : 'Unavailable' }}\n        </div>\n      </button>\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return {\n      units: [\n        {\n          id: \"WP-001\",\n          type: \"Industrial Pump\",\n          location: \"Sump Misano\",\n          status: \"NORMAL\"\n        },\n        {\n          id: \"WP-002\",\n          type: \"Industrial Pump\",\n          location: \"Sump Misano\",\n          status: \"NORMAL\"\n        },\n        {\n          id: \"WP-003\",\n          type: \"Industrial Pump\",\n          location: \"Sump Victoria\",\n          status: \"WARNING\"\n        },\n        {\n          id: \"WP-004\",\n          type: \"Industrial Pump\",\n          location: \"Sump Barat\",\n          status: \"CRITICAL\"\n        }\n      ]\n    }\n  },\n\n  methods: {\n    selectUnit(unit) {\n      if (unit.id !== \"WP-001\") return;\n\n      this.send({\n        payload: {\n          page: \"Equipment Detail\"\n        }\n      });\n    }\n  }\n}\n</script>\n\n<style>\n.unit-list {\n  width: 100%;\n  box-sizing: border-box;\n  color: #f8fafc;\n  font-family: Arial, sans-serif;\n  padding: 18px;\n  background: #081426;\n  border-radius: 8px;\n}\n\n.list-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 22px;\n}\n\n.list-heading h2 {\n  margin: 0 0 7px;\n  font-size: 21px;\n}\n\n.list-heading p {\n  margin: 0;\n  color: #94a3b8;\n  font-size: 13px;\n}\n\n.site-label {\n  background: #1e3150;\n  padding: 10px 18px;\n  border-radius: 20px;\n  font-size: 12px;\n}\n\n.unit-grid {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(0, 1fr));\n  gap: 16px;\n}\n\n.unit-card {\n  text-align: left;\n  padding: 20px;\n  min-height: 145px;\n  background: #17263e;\n  border: 1px solid #334155;\n  border-radius: 10px;\n  color: #f8fafc;\n  cursor: pointer;\n  transition: 0.2s;\n}\n\n.unit-card:hover {\n  border-color: #38bdf8;\n  transform: translateY(-3px);\n}\n\n.unit-card.disabled-card {\n  cursor: not-allowed;\n  opacity: 0.75;\n}\n\n.unit-card.disabled-card:hover {\n  transform: none;\n  border-color: #334155;\n}\n\n.unit-top {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 8px;\n}\n\n.unit-name {\n  font-size: 17px;\n  font-weight: bold;\n}\n\n.unit-status {\n  font-size: 11px;\n  font-weight: bold;\n}\n\n.normal { color: #22c55e; }\n.warning { color: #f59e0b; }\n.critical { color: #ef4444; }\n\n.unit-type {\n  margin: 15px 0 5px;\n  font-size: 13px;\n  color: #cbd5e1;\n}\n\n.unit-location {\n  margin: 0;\n  font-size: 12px;\n  color: #94a3b8;\n}\n\n.view-detail {\n  margin-top: 20px;\n  color: #38bdf8;\n  font-size: 12px;\n  font-weight: bold;\n}\n\n@media (max-width: 900px) {\n  .unit-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n\n@media (max-width: 576px) {\n  .unit-grid {\n    grid-template-columns: 1fr;\n  }\n\n  .list-heading h2 {\n    font-size: 18px;\n  }\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1310,
+        "y": 640,
+        "wires": [
+            [
+                "11da336c2eed7336",
+                "fa3001bfff1fa827"
+            ]
+        ]
+    },
+    {
+        "id": "11da336c2eed7336",
+        "type": "debug",
+        "z": "c4bf0aedfb7bc869",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1500,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "fa3001bfff1fa827",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Page Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1560,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "7d7dcd94b88dd6d8",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Back Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1260,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "78cd297d5fdd7984",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "93644c10eedcf8bf",
+        "page": "",
+        "ui": "",
+        "name": "trend_equipment_selection",
+        "order": 1,
+        "width": "12",
+        "height": "10",
+        "head": "",
+        "format": "\n<template>\n  <div class=\"unit-list\">\n    <div class=\"list-heading\">\n      <div>\n        <h2>Trend Equipment Selection</h2>\n        <p>Select equipment to view historical data</p>\n      </div>\n      <span class=\"site-label\">Plant ASMI</span>\n    </div>\n\n    <div class=\"unit-grid\">\n      <button\n        v-for=\"unit in units\"\n        :key=\"unit.id\"\n        class=\"unit-card\"\n        :class=\"{ 'disabled-card': unit.id !== 'WP-001' }\"\n        :disabled=\"unit.id !== 'WP-001'\"\n        @click=\"selectUnit(unit)\"\n      >\n        <div class=\"unit-top\">\n          <span class=\"unit-name\">{{ unit.id }}</span>\n          <span class=\"unit-status\" :class=\"unit.status.toLowerCase()\">\n            {{ unit.status }}\n          </span>\n        </div>\n\n        <p class=\"unit-type\">{{ unit.type }}</p>\n        <p class=\"unit-location\">{{ unit.location }}</p>\n        <div class=\"view-detail\">\n          {{ unit.id === 'WP-001' ? 'View Historical Data →' : 'Not Available' }}\n        </div>\n      </button>\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return {\n      units: [\n        { id: \"WP-001\", type: \"Industrial Pump\", location: \"Sump Misano\", status: \"NORMAL\" },\n        { id: \"WP-002\", type: \"Industrial Pump\", location: \"Sump Misano\", status: \"NORMAL\" },\n        { id: \"WP-003\", type: \"Industrial Pump\", location: \"Sump Victoria\", status: \"WARNING\" },\n        { id: \"WP-004\", type: \"Industrial Pump\", location: \"Sump Barat\", status: \"CRITICAL\" }\n      ]\n    }\n  },\n  methods: {\n    selectUnit(unit) {\n      if (unit.id !== \"WP-001\") return;\n\n      this.send({\n        payload: {\n          page: \"Industrial Pump Historical Data\"\n        }\n      });\n    }\n  }\n}\n</script>\n\n<style>\n.unit-list {\n  width: 100%;\n  box-sizing: border-box;\n  color: #f8fafc;\n  font-family: Arial, sans-serif;\n  padding: 18px;\n  background: #081426;\n  border-radius: 8px;\n}\n\n.list-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 22px;\n}\n\n.list-heading h2 {\n  margin: 0 0 7px;\n  font-size: 21px;\n}\n\n.list-heading p {\n  margin: 0;\n  color: #94a3b8;\n  font-size: 13px;\n}\n\n.site-label {\n  background: #1e3150;\n  padding: 10px 18px;\n  border-radius: 20px;\n  font-size: 12px;\n}\n\n.unit-grid {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(0, 1fr));\n  gap: 16px;\n}\n\n.unit-card {\n  text-align: left;\n  padding: 20px;\n  min-height: 145px;\n  background: #17263e;\n  border: 1px solid #334155;\n  border-radius: 10px;\n  color: #f8fafc;\n  cursor: pointer;\n  transition: 0.2s;\n}\n\n.unit-card:not(:disabled):hover {\n  border-color: #38bdf8;\n  transform: translateY(-3px);\n}\n\n.disabled-card {\n  opacity: 0.55;\n  cursor: not-allowed;\n}\n\n.unit-top {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 8px;\n}\n\n.unit-name {\n  font-size: 17px;\n  font-weight: bold;\n}\n\n.unit-status {\n  font-size: 11px;\n  font-weight: bold;\n}\n\n.normal { color: #22c55e; }\n.warning { color: #f59e0b; }\n.critical { color: #ef4444; }\n\n.unit-type {\n  margin: 15px 0 5px;\n  font-size: 13px;\n  color: #cbd5e1;\n}\n\n.unit-location {\n  margin: 0;\n  font-size: 12px;\n  color: #94a3b8;\n}\n\n.view-detail {\n  margin-top: 20px;\n  color: #38bdf8;\n  font-size: 12px;\n  font-weight: bold;\n}\n\n@media (max-width: 900px) {\n  .unit-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n\n@media (max-width: 576px) {\n  .unit-grid {\n    grid-template-columns: 1fr;\n  }\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1320,
+        "y": 160,
+        "wires": [
+            [
+                "536b78bf93b8f091"
+            ]
+        ]
+    },
+    {
+        "id": "536b78bf93b8f091",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Trend Page Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1580,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "cd8a6ab32d6b8d62",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "2ebc0c408a51faed",
+        "page": "",
+        "ui": "",
+        "name": "trend_back_navigation",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n  <div class=\"back-container\">\n    <button class=\"back-button\" @click=\"goBack\">\n      ← Back to Trend Equipment Selection\n    </button>\n  </div>\n</template>\n\n<script>\nexport default {\n  methods: {\n    goBack() {\n      this.send({\n        payload: {\n          page: \"Trend Equipment Selection\"\n        }\n      })\n    }\n  }\n}\n</script>\n\n<style>\n.back-container {\n  width: 100%;\n  padding: 8px 0 16px;\n}\n\n.back-button {\n  background: #1e3150;\n  color: #38bdf8;\n  border: 1px solid #334155;\n  border-radius: 8px;\n  padding: 11px 18px;\n  font-size: 13px;\n  font-weight: bold;\n  cursor: pointer;\n}\n\n.back-button:hover {\n  background: #263e60;\n}\n</style>",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1320,
+        "y": 720,
+        "wires": [
+            [
+                "3335feee9b2dcd29"
+            ]
+        ]
+    },
+    {
+        "id": "3335feee9b2dcd29",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Trend Back Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 1560,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "c74693c5d75ba3b4",
+        "type": "ui-template",
+        "z": "c4bf0aedfb7bc869",
+        "group": "0f0c0f88b39e48d3",
+        "page": "",
+        "ui": "",
+        "name": "PumpCare_Login",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "\n<template>\n  <div class=\"login-page\">\n    <div class=\"login-card\">\n      <div class=\"logo\">\n        <div class=\"gear\">⚙️</div>\n        <h1>Pump<span>Care</span></h1>\n        <p>Equipment Monitoring</p>\n      </div>\n\n      <h2>Selamat Datang</h2>\n      <p class=\"subtitle\">\n        Masuk untuk mengakses monitoring peralatan\n      </p>\n\n      <form @submit.prevent=\"login\">\n        <label>ID Teknisi</label>\n        <input\n          v-model=\"technicianId\"\n          type=\"text\"\n          placeholder=\"Masukkan ID Teknisi\"\n          required\n        />\n\n        <label>Password</label>\n        <input\n          v-model=\"password\"\n          type=\"password\"\n          placeholder=\"Masukkan Password\"\n          required\n        />\n\n        <p v-if=\"errorMessage\" class=\"error\">\n          {{ errorMessage }}\n        </p>\n\n        <button type=\"submit\">MASUK</button>\n      </form>\n\n      <p class=\"demo-note\">Demo Login — Simulasi</p>\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return {\n      technicianId: \"\",\n      password: \"\",\n      errorMessage: \"\"\n    }\n  },\n  methods: {\n    login() {\n      if (\n        this.technicianId === \"TECH001\" &&\n        this.password === \"pumpcare123\"\n      ) {\n        this.errorMessage = \"\";\n\n        this.send({\n          payload: {\n            page: \"Dashboard\"\n          }\n        });\n      } else {\n        this.errorMessage =\n          \"ID Teknisi atau Password salah!\";\n      }\n    }\n  }\n}\n</script>\n\n<style>\n.login-page {\n  min-height: 650px;\n  width: 100%;\n  background: #081426;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 30px 15px;\n  box-sizing: border-box;\n  font-family: Arial, sans-serif;\n  color: #f8fafc;\n}\n\n.login-card {\n  width: 100%;\n  max-width: 420px;\n  background: #17263e;\n  padding: 38px 32px;\n  border-radius: 15px;\n  box-sizing: border-box;\n  text-align: center;\n}\n\n.logo .gear {\n  font-size: 65px;\n  margin-bottom: 4px;\n}\n\n.logo h1 {\n  margin: 0;\n  font-size: 27px;\n  color: #16436c;\n  font-weight: bold;\n}\n\n.logo h1 span {\n  color: #f59e0b;\n}\n\n.logo p {\n  color: #94a3b8;\n  font-size: 12px;\n  margin: 2px 0 25px;\n}\n\n.login-card h2 {\n  font-size: 21px;\n  margin-bottom: 7px;\n}\n\n.subtitle {\n  color: #94a3b8;\n  font-size: 12px;\n  margin-bottom: 25px;\n}\n\n.login-card form {\n  text-align: left;\n}\n\n.login-card label {\n  display: block;\n  font-size: 12px;\n  margin: 13px 0 7px;\n  color: #cbd5e1;\n}\n\n.login-card input {\n  width: 100%;\n  box-sizing: border-box;\n  padding: 14px;\n  border: 1px solid #334155;\n  border-radius: 7px;\n  background: #0f1b2e;\n  color: white;\n  outline: none;\n}\n\n.login-card input:focus {\n  border-color: #3b82f6;\n}\n\n.login-card button {\n  width: 100%;\n  margin-top: 22px;\n  padding: 14px;\n  background: #3b82f6;\n  border: none;\n  border-radius: 7px;\n  color: white;\n  font-weight: bold;\n  cursor: pointer;\n}\n\n.login-card button:hover {\n  background: #2563eb;\n}\n\n.error {\n  color: #ef4444;\n  font-size: 12px;\n}\n\n.demo-note {\n  color: #64748b;\n  font-size: 10px;\n  margin-top: 20px;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 130,
+        "y": 400,
+        "wires": [
+            [
+                "1cf1e6765ac268e0"
+            ]
+        ]
+    },
+    {
+        "id": "1cf1e6765ac268e0",
+        "type": "ui-control",
+        "z": "c4bf0aedfb7bc869",
+        "name": "Login Navigation",
+        "ui": "b69ecc32c2dc814f",
+        "events": "none",
+        "outputs": 0,
+        "inputMode": "payload",
+        "actions": [],
+        "x": 230,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "78d7ca17f0dbd96a",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.37.0"
+        }
+    }
+]
